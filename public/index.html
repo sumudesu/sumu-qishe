@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f3e8">
+  <title>苏木棋社 · 象棋与揭棋</title>
+  <meta name="description" content="苏木棋社，在线下象棋、玩揭棋。选择四档电脑难度练棋，或创建房间与好友对弈。">
+  <link rel="icon" href="/mark.svg">
+  <link rel="preload" href="/song.woff2?v=3" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/engine.js"></script>
+  <script defer src="/game.js"></script>
+  <script defer src="/training.js"></script>
+  <script defer src="/bot.js"></script>
+  <script defer src="/opponent.js"></script>
+  <script defer src="/qr.js"></script>
+  <script defer src="/art.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand">苏木棋社<span>弈</span></div>
+    <nav>
+      <button id="sound" class="iconbtn" aria-label="关闭音效" title="关闭音效"></button>
+      <button id="help"><i data-icon="book"></i><span>玩法说明</span></button>
+      <button id="screen" class="iconbtn" aria-label="全屏" title="全屏"><i data-icon="expand"></i></button>
+    </nav>
+  </header>
+  <main>
+    <section class="table" aria-label="棋桌">
+      <div id="top-player" class="smallplayer"></div>
+      <div id="board" aria-label="中国象棋棋盘">
+        <div class="wood">
+          <div id="grid" aria-hidden="true"></div>
+          <div id="squares"></div>
+        </div>
+      </div>
+      <div id="bottom-player" class="smallplayer"></div>
+    </section>
+    <section class="panel" id="lobby">
+      <h1 class="heading">对弈大厅</h1>
+      <div id="modes" class="choices modes" role="group" aria-label="玩法">
+        <button data-mode="classic" aria-pressed="true"><span class="sample" id="open-stone"></span>中国象棋</button>
+        <button data-mode="hidden" aria-pressed="false"><span class="sample" id="closed-stone"></span>揭棋</button>
+      </div>
+      <div class="fields">
+        <div class="field nickname">
+          <label for="nickname">昵称</label>
+          <div class="edit"><input id="nickname" autocomplete="off" maxlength="10" placeholder="输入昵称"><button class="iconbtn" id="rand-name" title="换个昵称" aria-label="换个昵称"><i data-icon="dice"></i></button></div>
+        </div>
+        <div class="field">
+          <span>执子</span>
+          <div id="sides" class="choices" role="group" aria-label="执子">
+            <button data-side="r" aria-pressed="true"><b class="dot r"></b>红方</button>
+            <button data-side="random" aria-pressed="false"><i data-icon="shuffle"></i>随机</button>
+            <button data-side="b" aria-pressed="false"><b class="dot b"></b>黑方</button>
+          </div>
+        </div>
+        <div class="field">
+          <span>局时</span>
+          <div id="times" class="choices" role="group" aria-label="每方局时">
+            <button data-minutes="0" aria-pressed="true">不限时</button>
+            <button data-minutes="10" aria-pressed="false">10分</button>
+            <button data-minutes="20" aria-pressed="false">20分</button>
+            <button data-minutes="30" aria-pressed="false">30分</button>
+          </div>
+        </div>
+      </div>
+      <div class="start">
+        <button class="primary" id="ai" aria-haspopup="dialog"><i data-icon="bot"></i>人机对战</button>
+        <div class="friends">
+        <button class="primary" id="create"><i data-icon="plus"></i>创建房间</button>
+        <button class="secondary" id="join"><i data-icon="enter"></i>加入房间</button>
+        </div>
+      </div>
+      <button class="textbtn" id="local"><i data-icon="users"></i>同屏对弈</button>
+    </section>
+    <section class="panel" id="room" hidden></section>
+  </main>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <button class="iconbtn close" id="close" aria-label="关闭"><i data-icon="x"></i></button>
+    <div id="dialog-body"></div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript>请打开 JavaScript 以使用苏木棋社。</noscript>
+</body></html>

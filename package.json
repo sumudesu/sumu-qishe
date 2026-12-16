@@ -1,0 +1,14 @@
+{
+  "name": "sumu-qishe",
+  "version": "1.0.0",
+  "description": "苏木棋社 · 中国象棋、揭棋、好友联机和四档人机对战",
+  "private": true,
+  "homepage": "https://sumu-xiangqi-85m.biggertiger8.chatgpt.site/",
+  "repository": "github:sumudesu/sumu-qishe",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "build": "node cloud/build.mjs"
+  }
+}

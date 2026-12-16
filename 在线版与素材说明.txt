@@ -1,0 +1,41 @@
+﻿苏木棋社  ·  在线版
+
+电脑或手机直接打开 https://sumu-xiangqi-85m.biggertiger8.chatgpt.site/
+也可双击“在线对弈.url”，或用手机扫码打开“手机扫码进大厅.png”。
+两人无需在同一个 Wi-Fi 下，创建者也无需运行本地服务。
+
+人机对战
+
+中国象棋和揭棋均有四档难度。入门适合熟悉走法，初级会寻找吃子机会，
+中级会考虑对手的回击，高级会在限定时间内推演更多着法。实际搜索深度取决于
+设备速度和局面。揭棋时电脑根据公开棋盘和棋谱估计翻子结果，不读取暗子真身。
+
+• 选红方由你先走，选黑方由电脑先走，也可以随机执子。
+• 对局中点“换难度”即可保留棋盘和剩余时间继续下。浏览器会记住上次选择。
+• 两种人机对局都可连续悔棋。电脑思考时撤回你的上一步，已应答时连同电脑的回着一并撤回。
+  已用时间不退。揭棋悔棋后，暗子恢复原来的位置和身份，重走不会重新洗子。
+• 电脑在当前浏览器计算，不必开房。结束后可以再战或换档。刷新或离开页面会结束练习。
+
+好友联机
+
+1. 选中国象棋或揭棋，填写昵称，选择执子和每方局时。
+2. 点“创建房间”，把邀请链接或房间二维码发给朋友。对方可以用电脑或手机加入。
+3. 如果只发六位房间号，朋友需先打开相同的在线大厅，再点“加入房间”。
+4. 手机点击棋子和落点，电脑用鼠标点击。红方先手；被将军后须先解将。
+5. 原浏览器刷新能恢复席位。邀请链接只含房间号，房主不应清理浏览器存储。
+6. 在线房间在最后一次操作后约 6 小时失效。对局中关闭网页不会暂停计时。
+7. 大厅无需登录，拿到房间号的人可以占用空位。请仅与朋友分享，使用不含隐私的昵称。
+
+局域网备用版
+“双击开棋.cmd”用于 Windows 同一网络另开本地服务。具体方式见“使用说明.txt”。
+线上和本地房间互相独立，不能跨服务使用房间号。
+
+制作与授权
+背景保存在 public/pines.webp，由内置 imagegen 生成并转为 WebP。
+生成提示词如下
+
+Create one exquisite ORIGINAL horizontal 16:9 full-bleed traditional Chinese ink and muted mineral color landscape illustration, an atmospheric background painting for a premium Chinese chess game. The entire middle half of the frame is very light ivory mist and negative space above a quiet lake, so solid objects placed on it later will read clearly. Frame it with beautiful, detailed pine trees and pine branches on rocky cropped crags entering from the far LEFT edge toward the top left, layers of steep blue-green misty karst mountains receding in pale fog on BOTH far sides, a tiny distant warm vermilion sun near the upper right quarter, delicate flying ink birds, and on the extreme RIGHT near the bottom a tiny traditional dark tiled exquisite Chinese waterside pavilion among ink pines on a small outcrop, mirrored in the lake. A tiny skiff on the far left in the lower quarter. Sophisticated Song Dynasty gongbi and freehand shanshui wash, rich watery blue teal/jade highlights and inky indigo, light warm rice paper ivory, subtle fiber texture, serene and luminous, lots of airy white mist. Graceful asymmetry, refined, dimensional painterly brushwork. No text, no writing or letters, no seals, absolutely no user interface, no chess pieces or board or borders. Landscape painting only.
+
+棋子与标题使用 Ma Shan Zheng 的汉字子集，随附授权文件 public/OFL.txt。
+字体来源 https://github.com/google/fonts/tree/main/ofl/mashanzheng
+棋盘、棋子、基础图形与规则均独立实现。
